@@ -1,3 +1,7 @@
+
+do not run. this is not ready
+
+
 # Omarchy on CachyOS Installer
 
 An automated deployment engine designed to prepare an existing **CachyOS** or compatible Arch-family desktop for **Omarchy** (DHH's opinionated Hyprland workstation), with hardware profiles, package handling, and managed configuration backups.
